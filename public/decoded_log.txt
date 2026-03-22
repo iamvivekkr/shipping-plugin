@@ -1,0 +1,350 @@
+Array
+(
+    [data] => Array
+        (
+            [request] => Array
+                (
+                    [purchaseFlowId] => 245a3075-8a38-4282-882c-73f33c2680a8
+                    [lineItems] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [deliveryRuleId] => 03130389-ca30-4535-b72b-007750c9a398
+                                    [physicalProperties] => Array
+                                        (
+                                            [sku] => Tezt
+                                            [shippable] => 1
+                                        )
+
+                                    [name] => 田中太郎
+                                    [quantity] => 1
+                                    [price] => 455.00
+                                    [lineItemId] => 00000000-0000-0000-0000-000000000001
+                                    [totalPriceBeforeDiscount] => 455
+                                    [totalPrice] => 455
+                                    [catalogReference] => Array
+                                        (
+                                            [catalogItemId] => 2f7a1007-0058-41dc-a4b9-674b34be1241
+                                            [appId] => 215238eb-22a5-4c36-9e7b-e7c08025e04e
+                                            [options] => Array
+                                                (
+                                                    [options] => Array
+                                                        (
+                                                        )
+
+                                                    [variantId] => 00000000-0000-0000-0000-000000000000
+                                                )
+
+                                        )
+
+                                    [priceBeforeDiscount] => 455
+                                )
+
+                            [1] => Array
+                                (
+                                    [deliveryRuleId] => 03130389-ca30-4535-b72b-007750c9a398
+                                    [physicalProperties] => Array
+                                        (
+                                            [sku] => IPT-1
+                                            [shippable] => 1
+                                        )
+
+                                    [name] => IPT-1
+                                    [quantity] => 1
+                                    [price] => 700.00
+                                    [lineItemId] => 00000000-0000-0000-0000-000000000002
+                                    [totalPriceBeforeDiscount] => 700
+                                    [totalPrice] => 700
+                                    [catalogReference] => Array
+                                        (
+                                            [catalogItemId] => 58b8faac-5ff1-4bbf-b3c7-54cf99c2a3ca
+                                            [appId] => 215238eb-22a5-4c36-9e7b-e7c08025e04e
+                                            [options] => Array
+                                                (
+                                                    [options] => Array
+                                                        (
+                                                        )
+
+                                                    [variantId] => 00000000-0000-0000-0000-000000000000
+                                                )
+
+                                        )
+
+                                    [priceBeforeDiscount] => 700
+                                )
+
+                            [2] => Array
+                                (
+                                    [deliveryRuleId] => 03130389-ca30-4535-b72b-007750c9a398
+                                    [physicalProperties] => Array
+                                        (
+                                            [sku] => pro-v1
+                                            [shippable] => 1
+                                        )
+
+                                    [name] => I'm a product
+                                    [quantity] => 1
+                                    [price] => 242.10
+                                    [lineItemId] => 00000000-0000-0000-0000-000000000003
+                                    [totalPriceBeforeDiscount] => 242.1
+                                    [totalPrice] => 242.1
+                                    [catalogReference] => Array
+                                        (
+                                            [catalogItemId] => c8539b66-7a44-fe18-affc-afec4be8562a
+                                            [appId] => 215238eb-22a5-4c36-9e7b-e7c08025e04e
+                                            [options] => Array
+                                                (
+                                                    [options] => Array
+                                                        (
+                                                            [Color] => Orange
+                                                        )
+
+                                                    [variantId] => 0fef6dd1-a3f3-441f-ae46-289c21d57844
+                                                )
+
+                                        )
+
+                                    [priceBeforeDiscount] => 242.1
+                                )
+
+                        )
+
+                    [buyerContactDetails] => Array
+                        (
+                            [email] => seller5@gmail.com
+                        )
+
+                    [taxIncludedInPrices] => 
+                    [weightUnit] => KG
+                    [externalReferences] => Array
+                        (
+                        )
+
+                    [shippingDestination] => Array
+                        (
+                            [subdivisions] => Array
+                                (
+                                )
+
+                            [city] => Noida
+                            [countryFullname] => India
+                            [subdivisionFullname] => Uttar Pradesh
+                            [addressLine] => Sector 62
+                            [country] => IN
+                            [postalCode] => 201203
+                            [subdivision] => IN-UP
+                        )
+
+                    [shippingOrigin] => Array
+                        (
+                            [country] => IN
+                            [addressLine] => 
+                            [subdivisions] => Array
+                                (
+                                )
+
+                        )
+
+                )
+
+            [metadata] => Array
+                (
+                    [instanceId] => 9d41b9ee-3530-4873-87f8-5aa7af259a6f
+                    [appExtensionId] => 16236281-06b2-41e5-9741-b9c00df5ca6b
+                    [functionName] => GetShippingRates
+                    [languages] => Array
+                        (
+                            [0] => en
+                        )
+
+                    [appExtensionType] => ECOM_SHIPPING_RATES
+                    [currency] => INR
+                    [requestId] => 1774182112.310222341272333618021
+                    [identity] => Array
+                        (
+                            [identityType] => MEMBER
+                            [memberId] => 0e928aa9-38a3-45f3-8e2c-13fcf7d286e8
+                        )
+
+                )
+
+        )
+
+    [aud] => 26dbfcfc-dfab-434d-82f7-b75bc034b29f
+    [iss] => wix.com
+    [iat] => 1774182112
+    [exp] => 1774182172
+)
+Array
+(
+    [data] => Array
+        (
+            [request] => Array
+                (
+                    [purchaseFlowId] => 245a3075-8a38-4282-882c-73f33c2680a8
+                    [lineItems] => Array
+                        (
+                            [0] => Array
+                                (
+                                    [deliveryRuleId] => 03130389-ca30-4535-b72b-007750c9a398
+                                    [physicalProperties] => Array
+                                        (
+                                            [sku] => Tezt
+                                            [shippable] => 1
+                                        )
+
+                                    [name] => 田中太郎
+                                    [quantity] => 1
+                                    [price] => 455.00
+                                    [lineItemId] => 00000000-0000-0000-0000-000000000001
+                                    [totalPriceBeforeDiscount] => 455
+                                    [totalPrice] => 455
+                                    [catalogReference] => Array
+                                        (
+                                            [catalogItemId] => 2f7a1007-0058-41dc-a4b9-674b34be1241
+                                            [appId] => 215238eb-22a5-4c36-9e7b-e7c08025e04e
+                                            [options] => Array
+                                                (
+                                                    [options] => Array
+                                                        (
+                                                        )
+
+                                                    [variantId] => 00000000-0000-0000-0000-000000000000
+                                                )
+
+                                        )
+
+                                    [priceBeforeDiscount] => 455
+                                )
+
+                            [1] => Array
+                                (
+                                    [deliveryRuleId] => 03130389-ca30-4535-b72b-007750c9a398
+                                    [physicalProperties] => Array
+                                        (
+                                            [sku] => IPT-1
+                                            [shippable] => 1
+                                        )
+
+                                    [name] => IPT-1
+                                    [quantity] => 1
+                                    [price] => 700.00
+                                    [lineItemId] => 00000000-0000-0000-0000-000000000002
+                                    [totalPriceBeforeDiscount] => 700
+                                    [totalPrice] => 700
+                                    [catalogReference] => Array
+                                        (
+                                            [catalogItemId] => 58b8faac-5ff1-4bbf-b3c7-54cf99c2a3ca
+                                            [appId] => 215238eb-22a5-4c36-9e7b-e7c08025e04e
+                                            [options] => Array
+                                                (
+                                                    [options] => Array
+                                                        (
+                                                        )
+
+                                                    [variantId] => 00000000-0000-0000-0000-000000000000
+                                                )
+
+                                        )
+
+                                    [priceBeforeDiscount] => 700
+                                )
+
+                            [2] => Array
+                                (
+                                    [deliveryRuleId] => 03130389-ca30-4535-b72b-007750c9a398
+                                    [physicalProperties] => Array
+                                        (
+                                            [sku] => pro-v1
+                                            [shippable] => 1
+                                        )
+
+                                    [name] => I'm a product
+                                    [quantity] => 1
+                                    [price] => 242.10
+                                    [lineItemId] => 00000000-0000-0000-0000-000000000003
+                                    [totalPriceBeforeDiscount] => 242.1
+                                    [totalPrice] => 242.1
+                                    [catalogReference] => Array
+                                        (
+                                            [catalogItemId] => c8539b66-7a44-fe18-affc-afec4be8562a
+                                            [appId] => 215238eb-22a5-4c36-9e7b-e7c08025e04e
+                                            [options] => Array
+                                                (
+                                                    [options] => Array
+                                                        (
+                                                            [Color] => Orange
+                                                        )
+
+                                                    [variantId] => 0fef6dd1-a3f3-441f-ae46-289c21d57844
+                                                )
+
+                                        )
+
+                                    [priceBeforeDiscount] => 242.1
+                                )
+
+                        )
+
+                    [buyerContactDetails] => Array
+                        (
+                            [phone] => 01234567890
+                            [email] => seller5@gmail.com
+                        )
+
+                    [taxIncludedInPrices] => 
+                    [deliveryPreferences] => Array
+                        (
+                            [preferredCode] => 
+                        )
+
+                    [weightUnit] => KG
+                    [externalReferences] => Array
+                        (
+                        )
+
+                    [shippingDestination] => Array
+                        (
+                            [subdivisions] => Array
+                                (
+                                )
+
+                            [city] => Noida
+                            [countryFullname] => India
+                            [subdivisionFullname] => Uttar Pradesh
+                            [addressLine] => Sector 62
+                            [country] => IN
+                            [postalCode] => 201203
+                            [subdivision] => IN-UP
+                        )
+
+                )
+
+            [metadata] => Array
+                (
+                    [instanceId] => 9d41b9ee-3530-4873-87f8-5aa7af259a6f
+                    [appExtensionId] => 16236281-06b2-41e5-9741-b9c00df5ca6b
+                    [functionName] => GetShippingRates
+                    [languages] => Array
+                        (
+                            [0] => en
+                        )
+
+                    [appExtensionType] => ECOM_SHIPPING_RATES
+                    [currency] => INR
+                    [requestId] => 1774182113.358222267443954134524
+                    [identity] => Array
+                        (
+                            [identityType] => MEMBER
+                            [memberId] => 0e928aa9-38a3-45f3-8e2c-13fcf7d286e8
+                        )
+
+                )
+
+        )
+
+    [aud] => 26dbfcfc-dfab-434d-82f7-b75bc034b29f
+    [iss] => wix.com
+    [iat] => 1774182113
+    [exp] => 1774182173
+)

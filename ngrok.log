@@ -1,0 +1,47 @@
+t=2026-03-22T17:17:47+0530 lvl=info msg="no configuration paths supplied"
+t=2026-03-22T17:17:47+0530 lvl=info msg="using configuration at default config path" path=C:\\Users\\91896\\AppData\\Local/ngrok/ngrok.yml
+t=2026-03-22T17:17:47+0530 lvl=info msg="open config file" path=C:\\Users\\91896\\AppData\\Local\\ngrok\\ngrok.yml err=nil
+t=2026-03-22T17:17:47+0530 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2026-03-22T17:17:47+0530 lvl=eror msg="failed to reconnect session" obj=tunnels.session obj=csess id=824cd0cb52e1 err="authentication failed: Your ngrok-agent version \"3.3.1\" is too old. The minimum supported agent version for your account is \"3.20.0\". Update to a newer version with 'ngrok update', by downloading from https://ngrok.com/download, or by updating your SDK version. Paid accounts are currently excluded from minimum agent version requirements. To begin handling traffic immediately without updating your agent, upgrade to a paid plan: https://dashboard.ngrok.com/billing/choose-a-plan.\r\n\r\nERR_NGROK_121\r\n"
+t=2026-03-22T17:17:47+0530 lvl=eror msg="session closing" obj=tunnels.session err="authentication failed: Your ngrok-agent version \"3.3.1\" is too old. The minimum supported agent version for your account is \"3.20.0\". Update to a newer version with 'ngrok update', by downloading from https://ngrok.com/download, or by updating your SDK version. Paid accounts are currently excluded from minimum agent version requirements. To begin handling traffic immediately without updating your agent, upgrade to a paid plan: https://dashboard.ngrok.com/billing/choose-a-plan.\r\n\r\nERR_NGROK_121\r\n"
+t=2026-03-22T17:17:47+0530 lvl=info msg="received stop request" obj=app stopReq="{err:{Remote:true Inner:0xc0001ef280} restart:false}"
+t=2026-03-22T17:17:47+0530 lvl=eror msg="terminating with error" obj=app err="authentication failed: Your ngrok-agent version \"3.3.1\" is too old. The minimum supported agent version for your account is \"3.20.0\". Update to a newer version with 'ngrok update', by downloading from https://ngrok.com/download, or by updating your SDK version. Paid accounts are currently excluded from minimum agent version requirements. To begin handling traffic immediately without updating your agent, upgrade to a paid plan: https://dashboard.ngrok.com/billing/choose-a-plan.\r\n\r\nERR_NGROK_121\r\n"
+t=2026-03-22T17:17:47+0530 lvl=warn msg="failed to check for update" obj=updater err="Post \"https://update.equinox.io/check\": context canceled"
+t=2026-03-22T17:17:47+0530 lvl=crit msg="command failed" err="authentication failed: Your ngrok-agent version \"3.3.1\" is too old. The minimum supported agent version for your account is \"3.20.0\". Update to a newer version with 'ngrok update', by downloading from https://ngrok.com/download, or by updating your SDK version. Paid accounts are currently excluded from minimum agent version requirements. To begin handling traffic immediately without updating your agent, upgrade to a paid plan: https://dashboard.ngrok.com/billing/choose-a-plan.\r\n\r\nERR_NGROK_121\r\n"
+t=2026-03-22T17:17:47+0530 lvl=info msg="no more state changes" obj=tunnels.session
+t=2026-03-22T17:18:41+0530 lvl=info msg="no configuration paths supplied"
+t=2026-03-22T17:18:41+0530 lvl=info msg="using configuration at default config path" path=C:\\Users\\91896\\AppData\\Local\\ngrok\\ngrok.yml
+t=2026-03-22T17:18:41+0530 lvl=info msg="open config file" path=C:\\Users\\91896\\AppData\\Local\\ngrok\\ngrok.yml err=nil
+t=2026-03-22T17:18:41+0530 lvl=info msg="FIPS 140 mode" enabled=false
+t=2026-03-22T17:18:41+0530 lvl=info msg="starting web service" obj=web addr=127.0.0.1:4040 allow_hosts=[]
+t=2026-03-22T17:18:42+0530 lvl=info msg="client session established" obj=tunnels.session
+t=2026-03-22T17:18:42+0530 lvl=info msg="tunnel session started" obj=tunnels.session
+t=2026-03-22T17:18:42+0530 lvl=info msg="started tunnel" obj=tunnels name=command_line addr=http://localhost:8000 url=https://zachery-unquayed-judy.ngrok-free.dev
+t=2026-03-22T17:18:46+0530 lvl=info msg=start pg=/api/tunnels id=218af4a75c8f9761
+t=2026-03-22T17:18:46+0530 lvl=info msg=end pg=/api/tunnels id=218af4a75c8f9761 status=200 dur=557.5µs
+t=2026-03-22T17:18:58+0530 lvl=info msg=start pg=/api/tunnels id=500cb928541ac9cb
+t=2026-03-22T17:18:58+0530 lvl=info msg=end pg=/api/tunnels id=500cb928541ac9cb status=200 dur=0s
+t=2026-03-22T17:19:18+0530 lvl=warn msg="failed to open private leg" id=6d8b57e5ce61 privaddr=localhost:8000 err="dial tcp [::1]:8000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-22T17:19:41+0530 lvl=warn msg="failed to open private leg" id=911ba14b7671 privaddr=localhost:8000 err="dial tcp [::1]:8000: connectex: No connection could be made because the target machine actively refused it."
+t=2026-03-22T17:20:09+0530 lvl=info msg="join connections" obj=join id=757f7725c27e l=127.0.0.1:8000 r=223.233.67.60:4980
+t=2026-03-22T17:20:19+0530 lvl=info msg="join connections" obj=join id=88dc1efab3de l=127.0.0.1:8000 r=223.233.67.60:32086
+t=2026-03-22T17:28:54+0530 lvl=info msg="join connections" obj=join id=d5b61cf97c0e l=127.0.0.1:8000 r=223.233.67.60:16170
+t=2026-03-22T17:36:43+0530 lvl=info msg="join connections" obj=join id=932abb84732e l=127.0.0.1:8000 r=64.7.220.66:57942
+t=2026-03-22T17:36:44+0530 lvl=info msg="join connections" obj=join id=09d06d4a6abf l=127.0.0.1:8000 r=64.95.157.67:18493
+t=2026-03-22T17:37:19+0530 lvl=info msg="join connections" obj=join id=2d3a53bec22e l=127.0.0.1:8000 r=64.95.157.68:39766
+t=2026-03-22T17:37:20+0530 lvl=info msg="join connections" obj=join id=58da551ea480 l=127.0.0.1:8000 r=64.7.220.68:63136
+t=2026-03-22T17:39:58+0530 lvl=info msg="join connections" obj=join id=84320e57b6e0 l=127.0.0.1:8000 r=64.7.220.73:48622
+t=2026-03-22T17:39:59+0530 lvl=info msg="join connections" obj=join id=b8916ad6db76 l=127.0.0.1:8000 r=64.95.157.68:33858
+t=2026-03-22T17:40:34+0530 lvl=info msg="join connections" obj=join id=246b5a2a6867 l=127.0.0.1:8000 r=64.7.220.64:48146
+t=2026-03-22T17:40:36+0530 lvl=info msg="join connections" obj=join id=c4ec3e4fe61d l=127.0.0.1:8000 r=64.95.157.71:30386
+t=2026-03-22T17:41:14+0530 lvl=info msg="join connections" obj=join id=33973722dcda l=127.0.0.1:8000 r=64.7.220.74:5749
+t=2026-03-22T17:41:16+0530 lvl=info msg="join connections" obj=join id=cb2d32fcc16f l=127.0.0.1:8000 r=64.95.157.67:36095
+t=2026-03-22T17:41:20+0530 lvl=info msg="join connections" obj=join id=3a5db95d66d5 l=127.0.0.1:8000 r=64.95.157.71:40675
+t=2026-03-22T17:42:25+0530 lvl=info msg="join connections" obj=join id=cc07582f1519 l=127.0.0.1:8000 r=64.95.157.68:20535
+t=2026-03-22T17:42:25+0530 lvl=info msg="join connections" obj=join id=d62c5d2b16f7 l=127.0.0.1:8000 r=64.7.220.74:50191
+t=2026-03-22T17:44:24+0530 lvl=info msg="join connections" obj=join id=ca03c17c150d l=127.0.0.1:8000 r=64.7.220.73:62475
+t=2026-03-22T17:44:25+0530 lvl=info msg="join connections" obj=join id=f5a9e39c0dfa l=127.0.0.1:8000 r=64.95.157.68:22448
+t=2026-03-22T17:49:03+0530 lvl=info msg="join connections" obj=join id=ca92d2ffa175 l=127.0.0.1:8000 r=64.7.220.64:10392
+t=2026-03-22T17:49:04+0530 lvl=info msg="join connections" obj=join id=915918579635 l=127.0.0.1:8000 r=64.95.157.71:62373
+t=2026-03-22T17:51:52+0530 lvl=info msg="join connections" obj=join id=1802a5dcddbb l=127.0.0.1:8000 r=64.7.220.64:44773
+t=2026-03-22T17:51:53+0530 lvl=info msg="join connections" obj=join id=72776205f63f l=127.0.0.1:8000 r=64.95.157.71:51494
